@@ -1,0 +1,36 @@
+{
+  "venue": "Festival Square Demo Venue",
+  "scenarios": [
+    {
+      "id": "normal-egress",
+      "agents": 2500,
+      "exits": 4,
+      "blocked_exits": 0,
+      "temperature_c": 32,
+      "humidity": 45
+    },
+    {
+      "id": "blocked-gate",
+      "agents": 2500,
+      "exits": 4,
+      "blocked_exits": 1,
+      "temperature_c": 32,
+      "humidity": 45
+    },
+    {
+      "id": "heat-wave",
+      "agents": 2500,
+      "exits": 4,
+      "blocked_exits": 0,
+      "temperature_c": 42,
+      "humidity": 55
+    }
+  ],
+  "zones": [
+    {
+      "id": "z1",
+      "name": "Main Plaza",
+      "capacity": 3000
+    }
+  ]
+}

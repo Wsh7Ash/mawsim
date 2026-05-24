@@ -1,0 +1,75 @@
+openapi: "3.1.0"
+info:
+  title: "Mawsim API"
+  version: "0.1.0"
+  description: "Simulation-first crowd flow, evacuation, and heat-stress planning platform."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/venues:
+    post:
+      summary: "Mock adapter for POST /v1/venues"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/scenarios:
+    post:
+      summary: "Mock adapter for POST /v1/scenarios"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/simulation-runs:
+    post:
+      summary: "Mock adapter for POST /v1/simulation-runs"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/simulation-runs/{id}/cancel:
+    post:
+      summary: "Mock adapter for POST /v1/simulation-runs/{id}/cancel"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/simulation-runs/{id}/metrics:
+    get:
+      summary: "Mock adapter for GET /v1/simulation-runs/{id}/metrics"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/reports/export:
+    post:
+      summary: "Mock adapter for POST /v1/reports/export"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/scenarios/compare:
+    post:
+      summary: "Mock adapter for POST /v1/scenarios/compare"
+      responses:
+        200:
+          description: "Synthetic mock response"
